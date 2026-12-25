@@ -16,7 +16,7 @@
 
 - Currently Founding Engineer at **[Nudge](https://nudgenow.com)** (also active as [@sauravpatiatnudge](https://github.com/sauravpatiatnudge)).
 - Working on **Go, TypeScript/Node, ScyllaDB, Postgres, ClickHouse, Kubernetes (EKS), AWS, and MCP / applied AI**.
-- Active projects: **[agent-sync](https://github.com/mandosavi/agent-sync)** (sync local agents across devices), **[wave-lm](https://github.com/mandosavi/wave-lm)** (wave/quantum analogies for language reasoning), and **[TheoryOfLight](https://github.com/mandosavi/TheoryOfLight)** (verified Jyotish rule engine in Lean 4).
+- Active projects: **[wave-lm](https://github.com/mandosavi/wave-lm)** (wave/quantum analogies for language reasoning) and **[TheoryOfLight](https://github.com/mandosavi/TheoryOfLight)** (verified Jyotish rule engine in Lean 4).
 - Talk to me about **distributed systems, open source, space, books, and philosophy**.
 
 <h3 align="left">More ways to know:</h3>
