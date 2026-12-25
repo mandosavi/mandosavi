@@ -1,82 +1,63 @@
 <h2 align="left">
-<img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px" height="30px" /> 
+<img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px" height="30px" />
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com/?lines=Hey!+I'm+Saurav+Pati+or+say+his+bot;Glad+to+see+you+here;Believe+in+building+something?;Problems+add+a+reason+to+build+it.;Lets+discuss...;This+is+the+way.)]()
 <br>
-</h2> 
+</h2>
 
-<p align="left"> 
-<a href="https://www.linkedin.com/in/mandosavi/" target="blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&color=informational" alt="mandosavi" /></a>
-<a href="https://twitter.com/mandosavi" target="blank"><img src="https://img.shields.io/twitter/follow/mandosavi?logo=twitter&style=for-the-badge" alt="mandosavi" /></a> 
+<p align="left">
+<a href="https://www.linkedin.com/in/sauravpati" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://x.com/mandosavi" target="_blank"><img src="https://img.shields.io/twitter/follow/mandosavi?logo=twitter&style=for-the-badge" alt="Twitter" /></a>
+<a href="https://sauravpati.in" target="_blank"><img src="https://img.shields.io/badge/Website-sauravpati.in-242424?style=for-the-badge" alt="sauravpati.in" /></a>
+</p>
 
-<!-- <a href="https://mandosavi.hashnode.dev/" target="blank"><img src="https://img.shields.io/badge/Hashnode-2962FF?style=for-the-badge&logo=hashnode&color=blueviolet" alt="mandosavi" /></a>
-</p> -->
-
-<!-- <img src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif" alt="Coder GIF" width="400" align="right"/> -->
-
-<h4 align="left">I believe in Thoughts Become Things, and thrive on learning, developing & trying it out in my way. I always look forward about growing & building reliable systems with an incredible team. With growing experience in scalable systems, node, cloud infrastructure, DL and essentials of cyber-security...
-</h4>
+<h4 align="left">I believe in Thoughts Become Things. Founding Engineer building scalable, reliable systems and cloud infrastructure — writing about engineering, life, and philosophy at <a href="https://sauravpati.in">sauravpati.in</a>.</h4>
 <br>
 
-- 🔭 Currently more active as [@sauravpatiatnudge](https://github.com/sauravpatiatnudge) at **[Nudge](https://www.nudgenow.com/)** as a **Founding Engineer (Backend)**.
-- 🌱 Working and learning more on **node (with insights on V8), AWS, Cassandra (Scylla), Postgres, OLAP, ML pipelines, Devops and advanced and reliable systems at scale**
-- 💬 Talk to me about **Community, Open source, Hackathons, New technologies, Space, Books and those stuffs**
+- Currently Founding Engineer at **[Nudge](https://nudgenow.com)** (also active as [@sauravpatiatnudge](https://github.com/sauravpatiatnudge)).
+- Working on **Go, TypeScript/Node, ScyllaDB, Postgres, ClickHouse, Kubernetes (EKS), AWS, and MCP / applied AI**.
+- Active projects: **[agent-sync](https://github.com/mandosavi/agent-sync)** (sync local agents across devices), **[wave-lm](https://github.com/mandosavi/wave-lm)** (wave/quantum analogies for language reasoning), and **[TheoryOfLight](https://github.com/mandosavi/TheoryOfLight)** (verified Jyotish rule engine in Lean 4).
+- Talk to me about **distributed systems, open source, space, books, and philosophy**.
 
 <h3 align="left">More ways to know:</h3>
-  <p align="left">
-  <!-- <a href="https://twitter.com/mandosavi" target="_blank"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/twitter/twitter-original.svg" alt="twitter" width="20" height="20"/> </a>&nbsp -->
-   <!-- <a href="https://www.linkedin.com/in/mandosavi/" target="_blank"><img src="https://img.icons8.com/doodle/48/000000/linkedin--v2.png" height="25" width="25" alt="linkedin"/></a>&nbsp -->
-   <a href="https://open.spotify.com/user/ep95i7z1bzj974wqh901x63lt" target="_blank"><img src="https://img.icons8.com/fluency/96/000000/spotify.png" height="25" width="25" alt="spotify"/></a>&nbsp
-   <a href="https://mandosavi.hashnode.dev/" target="_blank"><img src="https://img.icons8.com/color/344/hashnode.png" height="25" width="25" alt="Hashnode"/></a>&nbsp
-    <a href="https://discordapp.com/users/mandosavi#2598" target="_blank"><img src="https://img.icons8.com/fluency/48/000000/discord.png" height="25" width="25" alt="discord"/></a>&nbsp
-    <a href="https://www.instagram.com/mandosavi/" target="_blank"><img src="https://img.icons8.com/nolan/48/instagram-new.png" height="25" width="25" alt="instagram"/></a>&nbsp
-   <a href="https://www.goodreads.com/user/show/111232575-saurav-pati" target="_blank"><img src="https://www.svgrepo.com/show/349384/goodreads.svg" height="20" width="20" alt="goodreads"/></a>&nbsp
-   <a href="https://sauravscribere.blogspot.com/" target="_blank"><img src="https://img.icons8.com/color/344/blogger.png" height="25" width="25" alt="Blogger"/></a>&nbsp
-  </p>
- 
+<p align="left">
+  <a href="https://mandosavi.substack.com" target="_blank"><img src="https://cdn.simpleicons.org/substack/FF6719" height="22" width="22" alt="Substack" /></a>&nbsp;&nbsp;
+  <a href="https://pixelfed.social/mandosavi" target="_blank"><img src="https://cdn.simpleicons.org/pixelfed/6366F1" height="22" width="22" alt="Pixelfed" /></a>&nbsp;&nbsp;
+  <a href="https://www.goodreads.com/mandosavi" target="_blank"><img src="https://cdn.simpleicons.org/goodreads/A58B6F" height="22" width="22" alt="Goodreads" /></a>&nbsp;&nbsp;
+  <a href="https://open.spotify.com/user/ep95i7z1bzj974wqh901x63lt" target="_blank"><img src="https://cdn.simpleicons.org/spotify/1DB954" height="22" width="22" alt="Spotify" /></a>&nbsp;&nbsp;
+  <a href="https://signal.me/#eu/F2QERcEGL-zQs60N54qcA2MjetEuIhKXQaJmN5NteMqUCPyhuChEErAp-WFdShtb" target="_blank"><img src="https://cdn.simpleicons.org/signal/3A76F0" height="22" width="22" alt="Signal" /></a>&nbsp;&nbsp;
+  <a href="mailto:sauravpati.me+site@gmail.com" target="_blank"><img src="https://cdn.simpleicons.org/gmail/EA4335" height="22" width="22" alt="Email" /></a>
+</p>
+
 ---
-<!-- Details Section-->
+
 <details align="left">
   <summary>My Favourite Tech stacks</summary>
 
   <ul>
-    <li>Node,Ts and Go</li>
-    <li>Cassandra, Scylla, Postgres, Clickhouse</li>
-    <li>AWS</li>
-    <li>Argo CD</li>
-    <li>Terraform</li>
-    <li>Docker and Kubernetes</li>
-    <li>Python and Tensorflow</li>
+    <li>Go, TypeScript, and Node</li>
+    <li>ScyllaDB, Cassandra, Postgres, ClickHouse</li>
+    <li>AWS, Kubernetes (EKS), Docker</li>
+    <li>Argo CD and Terraform</li>
+    <li>Python and Lean 4</li>
   </ul>
 
-  stacks and things I love and learning more about:
+  Things I'm exploring:
   <ul>
-    <li>Go</li>
-    <li>Applied AI</li>
-    <li>Reliable and Scalable Systems</li>
+    <li>Applied AI and MCP servers</li>
+    <li>Formal verification</li>
+    <li>Reliable and scalable systems</li>
     <li>MLOps</li>
   </ul>
-    
-</details> 
-
-<details> 
-  <summary>GitHub Profile Stats</summary>
-  <br/>
-    <a><img alt="Saurav Pati's Github Stats" src="https://denvercoder1-github-readme-stats.vercel.app/api/?username=manodavi&show_icons=true&count_private=true&theme=react&hide_border=true&bg_color=1F222E&title_color=F85D7F&icon_color=F8D866" height="150px" align="left"/></a>
-   
-  <a><img alt="Saurav Pati's Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mandosavi&langs_count=8&layout=compact&theme=react&hide_border=true&bg_color=1F222E&title_color=F85D7F&icon_color=F8D866&hide=Jupyter%20Notebook" height="150px"/></a>
-  <br/>
-  <b>Note:</b> Top languages is only a metric of the languages my public code consists of and doesn't reflect experience or skill level.
-   
-   <br>
 
 </details>
 
- <!-- Footer -->
-<!-- <samp>
-    <p align="center">
-        ════ ⋆★⋆ ════
-        <br>
-        "Happy Coding👨‍💻!"
-    </p>
-</samp> -->
+<details>
+  <summary>GitHub Profile Stats</summary>
+  <br/>
+  <a><img alt="Saurav Pati's GitHub Stats" src="https://github-readme-stats.vercel.app/api/?username=mandosavi&show_icons=true&count_private=true&theme=react&hide_border=true&bg_color=1F222E&title_color=F85D7F&icon_color=F8D866" height="150px" align="left"/></a>
+  <a><img alt="Saurav Pati's Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mandosavi&langs_count=8&layout=compact&theme=react&hide_border=true&bg_color=1F222E&title_color=F85D7F&icon_color=F8D866&hide=Jupyter%20Notebook" height="150px"/></a>
+  <br/>
+  <b>Note:</b> Top languages is only a metric of the languages my public code consists of and doesn't reflect experience or skill level.
+  <br>
+</details>
